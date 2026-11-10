@@ -54,9 +54,8 @@
 ## 🚀 Featured Projects
 
 - [AI Phishing Email Detector](https://github.com/Ameenkhalander/AI-Phishing-Email-Detector)
-- [My Portfolio Website](https://ameenkhalander.github.io/portfolio-website/)
 - [Gravity Flip Game](https://gravity-flip-2bb66.web.app)
-
+- [secure-message](https://github.com/Ameenkhalander/secure-messenger.git)
 ## 🌐 Connect With Me
 
 <p align="left">
