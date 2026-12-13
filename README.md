@@ -1,73 +1,56 @@
+# 👋 Hi, I'm Mohammed Ameen Khalandar
 
-<h1 align="center">Hi 👋, I'm Mohammed Ameen</h1>
-
-<h3 align="center">Information Science Engineering Student | Python Developer | Aspiring Cybersecurity & AI Engineer</h3>
+### Information Science Engineering Student | Cybersecurity Enthusiast | Python Developer | Cloud Security Explorer
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ameenkhalander&label=Profile%20Views&color=blue&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=Ameenkhalander&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Ameenkhalander?label=Followers&style=flat&color=blue" alt="GitHub followers" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Information Science Engineering student at NMIT, Bengaluru.
-- 💻 Interested in Python, Java, Data Structures and Algorithms.
-- 🔐 Exploring Cybersecurity and Ethical Hacking.
-- 🌱 Currently learning Java, Python, MySQL and DSA.
-- 🎯 Focused on building real-world projects and improving my development skills.
+I'm an Information Science and Engineering student at **NMIT, Bengaluru**, passionate about building practical software solutions and exploring the world of cybersecurity.
 
-## 🔭 Currently Working On
+- 🎓 Pursuing B.E. in Information Science and Engineering.
+- 🔐 Exploring Cybersecurity, Ethical Hacking, and Cloud Security.
+- 💻 Working with Python, Java, C, JavaScript, and SQL.
+- ☁️ Exploring AWS, Cloud Infrastructure, and Security Monitoring.
+- 🧪 Practicing cybersecurity through hands-on labs on TryHackMe.
+- 🚀 Building real-world projects that combine software development and security.
+- 📚 Constantly learning, experimenting, and improving.
 
-- Python programming projects
-- Java and DSA problem solving
-- MySQL database development
-- Cybersecurity labs on TryHackMe
-
-## 🤝 Looking to Collaborate On
-
-- Python development projects
-- Machine Learning projects
-- Cybersecurity projects
-- Open-source contributions
-
-## 🛠️ Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,c,mysql,html,css,js,react,nodejs,flask,git,github,linux,vscode" />
-</p>
-
-## 📊 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Ameenkhalander&show_icons=true&theme=tokyonight" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ameenkhalander&layout=compact&theme=tokyonight" height="180"/>
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ameenkhalander&theme=tokyonight" />
-</p>
-
-## 🚀 Featured Projects
-
-- [AI Phishing Email Detector](https://github.com/Ameenkhalander/AI-Phishing-Email-Detector)
-- [Gravity Flip Game](https://gravity-flip-2bb66.web.app)
-- [secure-message](https://github.com/Ameenkhalander/secure-messenger.git)
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="https://github.com/Ameenkhalander">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-</p>
+**My goal:** To become a skilled cybersecurity professional with strong foundations in software engineering, networking, and cloud technologies.
 
 ---
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! Let's learn and build together.
+## 🚀 What I'm Currently Working On
+
+| Area | Focus |
+|---|---|
+| 🔐 Cybersecurity | Network Security, SOC Fundamentals, Ethical Hacking |
+| ☁️ Cloud Security | AWS, IAM, S3 Security, Cloud Monitoring |
+| 💻 Programming | Python, Java, C, JavaScript |
+| 🧠 Problem Solving | Data Structures and Algorithms |
+| 🗄️ Databases | MySQL, MongoDB |
+| 🌐 Development | Full-Stack Development |
+| 🧪 Hands-on Learning | TryHackMe and Security Labs |
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js" />
 </p>
+
+### Web Development & Frameworks
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,flask" />
+</p>
+
+### Databases & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb
