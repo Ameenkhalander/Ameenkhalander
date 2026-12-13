@@ -20,7 +20,6 @@
 - 💻 Interested in software development, Python, and problem-solving.
 - 🔐 Exploring cybersecurity, network security, and cloud security.
 - ☁️ Learning cloud technologies and infrastructure.
-- 🚀 Enjoy building practical projects and learning new technologies.
 - 🎯 Working towards a career in technology and cybersecurity.
 
 ---
@@ -91,6 +90,3 @@ Machine learning-based intrusion detection project focused on identifying cyber 
   </a>
 </p>
 
-<p align="center">
-  <i>"Keep learning, keep building, and keep improving."</i>
-</p>
