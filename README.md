@@ -1,178 +1,96 @@
 
-<h1 align="center">Hi 👋, I'm Mohammed Ameen Khalandar</h1>
+<h1 align="center">Hi, I'm Mohammed Ameen Khalandar 👋</h1>
 
-<h3 align="center">
-  Information Science Engineering Student | Python Developer | Aspiring Cybersecurity Engineer
-</h3>
+<h3 align="center">Information Science & Engineering Student | Developer | Technology Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Python+Developer;Cloud+Security+Learner;Building+Practical+Projects;Always+Learning+Something+New" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Python+Developer;Exploring+Cybersecurity;Cloud+and+Full+Stack+Development;Always+Learning+and+Building" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ameenkhalander&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Ameenkhalander?label=FOLLOWERS&style=for-the-badge&color=blue" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/Ameenkhalander?affiliations=OWNER&label=STARS&style=for-the-badge&color=yellow" alt="GitHub stars" />
+  <img src="https://komarev.com/ghpvc/?username=Ameenkhalander&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Ameenkhalander?style=for-the-badge&color=blue&label=FOLLOWERS" alt="GitHub followers" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Information Science and Engineering student at **NMIT, Bengaluru**.
-- 🔐 Interested in Cybersecurity, SOC Operations, Network Security, and Cloud Security.
-- 🐍 Developing projects using Python and modern technologies.
-- ☁️ Exploring AWS, Google Cloud, and cloud infrastructure security.
-- 🛠️ Building practical projects to strengthen my development and security skills.
-- 📚 Learning through hands-on labs, documentation, and technical projects.
-- 🎯 Career goal: Become a Cybersecurity Analyst and grow into Cloud Security.
-
----
-
-## 🚀 Current Focus
-
-- Cybersecurity fundamentals and practical labs.
-- SOC Analyst skills, networking, and Linux.
-- Python programming and problem-solving.
-- AWS security monitoring and cloud infrastructure.
-- Full-stack development and database technologies.
+- 🎓 B.E. Information Science & Engineering student at NMIT, Bengaluru.
+- 💻 Interested in software development, Python, and problem-solving.
+- 🔐 Exploring cybersecurity, network security, and cloud security.
+- ☁️ Learning cloud technologies and infrastructure.
+- 🚀 Enjoy building practical projects and learning new technologies.
+- 🎯 Working towards a career in technology and cybersecurity.
 
 ---
 
-## 🧰 Tech Stack
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js" alt="Programming languages" />
-</p>
-
-### Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,flask" alt="Web development technologies" />
-</p>
-
-### Cloud, Databases & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,mysql,mongodb,docker,git,github,linux,vscode,postman" alt="Cloud and development tools" />
-</p>
-
----
-
-## 💻 Featured Projects
-
-### 1. CloudSentinel — Cloud Security Monitoring
-
-A Python-based cloud security monitoring project designed to inspect AWS resources and identify security configuration issues.
-
-- AWS resource discovery using Boto3.
-- EC2 and S3 inventory.
-- S3 security configuration checks.
-- IAM user scanning.
-- Streamlit-based monitoring dashboard.
-
-🔗 **Repository:** [CloudSentinel](https://github.com/Ameenkhalander/CloudSentinel)
-
-### 2. AI Phishing Email Detector
-
-A machine-learning project that classifies emails to identify potential phishing messages.
-
-- TF-IDF feature extraction.
-- Logistic Regression.
-- Naive Bayes.
-- Random Forest.
-- Text classification.
-
-🔗 **Repository:** [AI Phishing Email Detector](https://github.com/Ameenkhalander/AI-Phishing-Email-Detector)
-
-### 3. Sealed — Secure Messenger
-
-A messaging application developed using Python and web technologies.
-
-- Flask backend.
-- Socket.IO communication.
-- Real-time messaging functionality.
-
-🔗 **Repository:** [Secure Messenger](https://github.com/Ameenkhalander/secure-messenger)
-
-### 4. Gravity Flip
-
-A browser-based game project.
-
-🔗 **Live Demo:** [Play Gravity Flip](https://gravity-flip-2bb66.web.app)
-
----
-
-## 📊 GitHub Statistics
+## Tech Stack
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ameenkhalander&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ameenkhalander&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,express,mongodb,mysql,aws,gcp,git,github,linux,docker,vscode&perline=9" alt="Technology skills" />
 </p>
 
 ---
 
-## 🔥 Contribution Streak
+## Featured Projects
+
+### CloudSentinel
+Cloud security monitoring project using Python, AWS Boto3, and Streamlit to inspect cloud resources and identify security configuration issues.
+
+[View Project](https://github.com/Ameenkhalander/CloudSentinel)
+
+### Ensemble Learning-Based Intrusion Detection
+Machine learning-based intrusion detection project focused on identifying cyber attacks in Industrial IoT networks using network traffic data and ensemble learning techniques.
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ameenkhalander&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ameenkhalander&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used programming languages" />
+</p>
+
+---
+
+## Contribution Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Ameenkhalander&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
----
-
-## 📈 Contribution Activity
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ameenkhalander&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ameenkhalander&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+## Currently Learning
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ameenkhalander/Ameenkhalander/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-</p>
-
----
-
-## 🏆 Certifications & Learning
-
-- TryHackMe — Pre Security.
-- Google Cloud — Cloud Engineering / Cloud Computing Foundations.
-- Cisco — Networking Basics.
-- Red Hat — RH104: Getting Started with Linux Fundamentals.
-- TryHackMe — Cyber Security 101 (learning).
+- Cybersecurity and network security
+- Python programming and automation
+- Cloud computing and AWS
+- Full-stack web development
+- Machine learning fundamentals
+- Data Structures and Algorithms
 
 ---
 
-## 📚 Currently Exploring
-
-- Network Security and TCP/IP.
-- Linux and system administration.
-- Python automation and scripting.
-- AWS security and cloud monitoring.
-- Machine Learning fundamentals.
-- Full-stack development.
-- Data Structures and Algorithms.
-
----
-
-## 🤝 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammad-ameen-khalandar-424b3231a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Ameenkhalander">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:ameenkhalander76@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 <p align="center">
-  💬 Always open to learning, collaboration, and interesting technical discussions.
+  <i>"Keep learning, keep building, and keep improving."</i>
 </p>
-
-<h3 align="center">⭐ Keep Learning. Keep Building. Keep Growing. ⭐</h3>
