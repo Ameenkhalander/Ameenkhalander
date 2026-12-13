@@ -14,7 +14,6 @@
 - 🎓 Information Science Engineering student at NMIT, Bengaluru.
 - 💻 Interested in Python, Java, Data Structures and Algorithms.
 - 🔐 Exploring Cybersecurity and Ethical Hacking.
-- 🤖 Interested in Machine Learning and Artificial Intelligence.
 - 🌱 Currently learning Java, Python, MySQL and DSA.
 - 🎯 Focused on building real-world projects and improving my development skills.
 
